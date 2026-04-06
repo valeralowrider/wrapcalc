@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+websockets
+python-multipart
+sqlalchemy
+aiofiles
+python-dotenv
+Pillow
